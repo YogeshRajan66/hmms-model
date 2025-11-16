@@ -10,8 +10,7 @@ from datetime import datetime
 HOSTEL_ID = "68f6798247c92393d0097e4f"
 BASE_URL = "http://localhost:3001"
 CSV_FILE = "paid-students-form.csv"
-JWT_COOKIE = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGZmY2E4MjhmMmEwN2RmNDIxMDE0MWYiLCJyZWdpc3Rlck5vIjoiNzE3NzIyMTczMDMiLCJyb2xlIjoic3R1ZGVudCIsImlhdCI6MTc2MjE5Mjc4OCwiZXhwIjoxNzYyMjc5MTg4fQ.2yxs6qFSI30zIcNAHJoGuhov0TGsz5SlMaz3CEyMFg0"
-# ----------------------------------------------------
+JWT_COOKIE = "by_pass"
 
 session = requests.Session()
 session.cookies.set("jwt", JWT_COOKIE)
